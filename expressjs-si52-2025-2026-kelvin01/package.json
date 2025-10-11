@@ -1,0 +1,27 @@
+{
+    "name": "expressjs-si52-2025-2026-marccz01",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "nodemon app.js"
+    },
+    "repository": {
+        "type": "module",
+        "url": "git+https://github.com/Let-sLearnCodingTogether/expressjs-si52-2025-2026-marccz01.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Let-sLearnCodingTogether/expressjs-si52-2025-2026-marccz01/issues"
+    },
+    "homepage": "https://github.com/Let-sLearnCodingTogether/expressjs-si52-2025-2026-marccz01#readme",
+    "dependencies": {
+        "bcrypt": "^6.0.0",
+        "ejs": "^3.1.10",
+        "express": "^5.1.0",
+        "mongoose": "^8.18.3",
+        "nodemon": "^3.1.10"
+    }
+}
